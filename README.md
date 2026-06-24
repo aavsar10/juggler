@@ -1,15 +1,20 @@
-# juggler
+# jiggly juggly juggler
 
-To install dependencies:
+So basically what this does is just "juggling" the letters between the first and last letter of every word provided in ./input.txt.
 
-```bash
-bun install
+## Example
+
+#### input.txt:
+```
+im so scared to turn off invisible mode on discord
 ```
 
-To run:
-
-```bash
-bun run index.ts
+#### Output:
+```
+im so srcead to trun off ivinislbe mode on dcsorid
 ```
 
-This project was created using `bun init` in bun v1.3.14. [Bun](https://bun.com) is a fast all-in-one JavaScript runtime.
+## Additional bullshit
+
+#### Comments
+You can add comments using `//`. Comments can be anywhere in the word. What's after the `//` will not be juggled and will just be ignored. I also have no idea why i added this.
